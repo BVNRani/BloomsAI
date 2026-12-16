@@ -1,0 +1,6 @@
+1. Define deadlock.
+2. Explain the FCFS scheduling algorithm.
+3. Calculate average waiting time using FCFS for bursts of 5 and 3 ms with both arriving at zero.
+4. Compare two parse trees and identify where they diverge.
+5. Justify your choice of scheduling policy using throughput and fairness.
+6. Design a new timetable generator for a department.
